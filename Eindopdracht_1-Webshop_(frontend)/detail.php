@@ -113,7 +113,7 @@ if (!empty($_SESSION['recently_viewed'])) {
                 </div>
                 <div class="info-tile">
                     <strong>Premium service</strong>
-                    <span>Gratis verzending en nette support na je aankoop.</span>
+                    <span>Gratis verzending en nette support na uw aankoop.</span>
                 </div>
             </section>
 

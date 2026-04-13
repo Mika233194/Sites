@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="nl">
 
 <head>
@@ -37,15 +37,16 @@
                     <a class="active" href="cart.php">Winkelmand</a>
                     <a href="inloggen.php">Inloggen</a>
                     <a href="registreren.php">Registreren</a>
-                    <input type="text" id="searchInput" placeholder="Zoek jouw iPhone">
+                    <input type="text" id="searchInput" placeholder="Zoek uw iPhone">
                 </div>
             </div>
 
             <section class="hero-banner">
                 <div class="hero-copy">
                     <p class="eyebrow">Nieuwe collectie</p>
-                    <h2>Vind snel de iPhone die past bij jouw budget en opslag.</h2>
-                    <p class="hero-text">Gebruik de filters hieronder om modellen, opslag en prijs te vergelijken. Alles staat overzichtelijk op een rustige, moderne pagina.</p>
+                    <h2>Vind snel de iPhone die past bij uw budget en opslag.</h2>
+                    <p class="hero-text">Gebruik de filters hieronder om modellen, opslag en prijs te vergelijken. Alles
+                        staat overzichtelijk op een rustige, moderne pagina.</p>
                 </div>
 
                 <div class="hero-stats">
@@ -78,7 +79,8 @@
                         <input type="number" id="maxInput" min="0" max="1849" step="1" placeholder="Max &euro;1849">
                     </div>
 
-                    <label class="price-label">&euro;<span id="minWaarde">0</span> - &euro;<span id="maxWaarde">1849</span></label>
+                    <label class="price-label">&euro;<span id="minWaarde">0</span> - &euro;<span
+                            id="maxWaarde">1849</span></label>
 
                     <div class="range-container">
                         <div class="range-track" id="rangeTrack"></div>
@@ -125,12 +127,9 @@
 
         <main class="container">
             <?php foreach ($producten as $product): ?>
-                <article class="product"
-                    data-id="<?= $product['id']; ?>"
-                    data-name="<?= htmlspecialchars($product['name']); ?>"
-                    data-price="<?= $product['price']; ?>"
-                    data-opslag="<?= $product['opslag']; ?>"
-                    data-categorie="<?= $product['categorie']; ?>">
+                <article class="product" data-id="<?= $product['id']; ?>"
+                    data-name="<?= htmlspecialchars($product['name']); ?>" data-price="<?= $product['price']; ?>"
+                    data-opslag="<?= $product['opslag']; ?>" data-categorie="<?= $product['categorie']; ?>">
                     <div class="product-image-wrap">
                         <img src="<?= $product['afbeelding']; ?>" alt="<?= htmlspecialchars($product['name']); ?>">
                     </div>
@@ -175,7 +174,8 @@
         <div class="footer-content">
             <div>
                 <p class="footer-brand">QZ Webshop</p>
-                <p class="footer-text">Premium iPhones, duidelijke specificaties en een rustige shop-ervaring op elk scherm.</p>
+                <p class="footer-text">Premium iPhones, duidelijke specificaties en een rustige shop-ervaring op elk
+                    scherm.</p>
             </div>
             <div class="footer-links">
                 <a href="index.php">Home</a>
@@ -219,7 +219,7 @@
             }
         }
 
-        window.onload = function() {
+        window.onload = function () {
             const MAX_PRICE = 1849;
             const minSlider = document.getElementById("minprice");
             const maxSlider = document.getElementById("maxprice");
@@ -293,8 +293,8 @@
                     let opslagMatch =
                         opslagChecked.length === 0 ||
                         opslagChecked
-                        .map(x => x.replace(/\s/g, '').toUpperCase())
-                        .includes(opslag.toUpperCase());
+                            .map(x => x.replace(/\s/g, '').toUpperCase())
+                            .includes(opslag.toUpperCase());
 
                     let categorieMatch = categorieChecked.length === 0 || categorieChecked.includes(categorie);
 
@@ -367,14 +367,14 @@
         let cart = {};
 
         fetch("cart_action.php", {
-                method: "POST",
-                headers: {
-                    "Content-Type": "application/json"
-                },
-                body: JSON.stringify({
-                    action: "get"
-                })
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({
+                action: "get"
             })
+        })
             .then(res => res.json())
             .then(data => {
                 cart = data;
@@ -388,17 +388,17 @@
             let price = product.dataset.price;
 
             fetch("cart_action.php", {
-                    method: "POST",
-                    headers: {
-                        "Content-Type": "application/json"
-                    },
-                    body: JSON.stringify({
-                        action: "add",
-                        id,
-                        name,
-                        price
-                    })
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify({
+                    action: "add",
+                    id,
+                    name,
+                    price
                 })
+            })
                 .then(res => res.json())
                 .then(data => {
                     cart = data;
@@ -456,4 +456,3 @@
 </body>
 
 </html>
-

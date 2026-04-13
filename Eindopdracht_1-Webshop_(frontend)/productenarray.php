@@ -1,6 +1,4 @@
 <?php
-
-
 $producten = [
 
     ["id"=>1,"name"=>"iPhone 11 - 64GB","price"=>499,"opslag"=>"64GB","categorie"=>"11","afbeelding"=> "https://media.s-bol.com/Rro3LMv9KgRY/k56VJgY/550x754.jpg"],

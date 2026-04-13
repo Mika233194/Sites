@@ -13,13 +13,13 @@
         <section class="auth-hero">
             <a class="back-link" href="index.php">&larr; Terug naar webshop</a>
             <p class="auth-kicker">Welkom terug</p>
-            <h1>Log in op je QZ-account</h1>
+            <h1>Log in op uw QZ-account</h1>
             <p class="auth-intro">Deze pagina is alvast klaar voor later. Zonder database werkt het nog niet echt, maar de hele flow en opmaak staan al netjes klaar.</p>
 
             <div class="auth-benefits">
                 <div class="benefit-card">
                     <strong>Sneller terug</strong>
-                    <span>Direct naar je winkelmand en favoriete producten.</span>
+                    <span>Direct naar uw winkelmand en favoriete producten.</span>
                 </div>
                 <div class="benefit-card">
                     <strong>Rustige flow</strong>
@@ -31,8 +31,8 @@
         <section class="auth-card auth-card-login">
             <div class="card-header">
                 <p class="card-kicker">Inloggen</p>
-                <h2>Fijn dat je er bent</h2>
-                <p>Vul je e-mailadres en wachtwoord in om verder te gaan.</p>
+                <h2>Fijn dat u er bent</h2>
+                <p>Vul uw e-mailadres en wachtwoord in om verder te gaan.</p>
             </div>
 
             <form method="POST" class="auth-form">

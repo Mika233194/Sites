@@ -13,8 +13,8 @@
         <section class="auth-hero">
             <a class="back-link" href="index.php">&larr; Terug naar webshop</a>
             <p class="auth-kicker">Nieuw account</p>
-            <h1>Maak je QZ-account aan</h1>
-            <p class="auth-intro">Bewaar je favoriete producten, volg later je bestellingen en rond straks sneller af. De registratie hoeft nu nog niet echt te werken, maar de ervaring voelt alvast compleet.</p>
+            <h1>Maak uw QZ-account aan</h1>
+            <p class="auth-intro">Bewaar uw favoriete producten, volg later uw bestellingen en rond straks sneller af. De registratie hoeft nu nog niet echt te werken, maar de ervaring voelt alvast compleet.</p>
 
             <div class="auth-benefits">
                 <div class="benefit-card">
@@ -32,7 +32,7 @@
             <div class="card-header">
                 <p class="card-kicker">Registreren</p>
                 <h2>Jouw gegevens</h2>
-                <p>Vul hieronder je gegevens in om een account aan te maken.</p>
+                <p>Vul hieronder uw gegevens in om een account aan te maken.</p>
             </div>
 
             <form method="POST" class="auth-form">
@@ -113,7 +113,7 @@
 
                     <div class="form-field">
                         <label for="wachtwoord2">Herhaal wachtwoord</label>
-                        <input id="wachtwoord2" type="password" name="wachtwoord2" placeholder="Herhaal je wachtwoord" required>
+                        <input id="wachtwoord2" type="password" name="wachtwoord2" placeholder="Herhaal uw wachtwoord" required>
                     </div>
                 </div>
 
@@ -125,7 +125,7 @@
                 <button type="submit" class="primary-button">Registreren</button>
             </form>
 
-            <p class="switch-link">Heb je al een account? <a href="inloggen.php">Log hier in</a></p>
+            <p class="switch-link">Heb u al een account? <a href="inloggen.php">Log hier in</a></p>
         </section>
     </div>
 
@@ -133,7 +133,7 @@
         <div class="footer-content">
             <div>
                 <p class="footer-brand">QZ Webshop</p>
-                <p class="footer-text">Maak eenvoudig een demo-account aan en bereid je webshopflow alvast netjes voor.</p>
+                <p class="footer-text">Maak eenvoudig een demo-account aan en bereid uw webshopflow alvast netjes voor.</p>
             </div>
             <div class="footer-links">
                 <a href="index.php">Home</a>

@@ -23,7 +23,7 @@ if (!$order) {
         <section class="thankyou-card">
             <p class="checkout-kicker">Bestelling voltooid</p>
             <h1>Bedankt voor je bestelling</h1>
-            <p class="thankyou-text">Je bestelling is succesvol geplaatst. In een echte webshop zou je nu een e-mailbevestiging ontvangen, maar voor deze demo laten we alles netjes op deze pagina zien.</p>
+            <p class="thankyou-text">Je bestelling is succesvol geplaatst.In uw mail zal u een bevestigingsmail ontvangen.</p>
 
             <div class="thankyou-grid">
                 <div class="thankyou-panel">

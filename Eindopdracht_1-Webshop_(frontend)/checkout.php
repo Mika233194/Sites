@@ -106,8 +106,8 @@ foreach ($cart as $id => $item) {
         <header class="checkout-header">
             <a class="back-link" href="cart.php">&larr; Terug naar winkelmand</a>
             <p class="checkout-kicker">Afrekenen</p>
-            <h1>Rond je bestelling af</h1>
-            <p class="checkout-intro">Vul je gegevens in, kies een betaalmethode en plaats daarna je bestelling. Deze checkout werkt zonder database en gebruikt alleen de sessie.</p>
+            <h1>Rond uw bestelling af</h1>
+            <p class="checkout-intro">Vul uw gegevens in, kies een betaalmethode en plaats daarna uw bestelling. Deze checkout werkt zonder database en gebruikt alleen de sessie.</p>
         </header>
 
         <div class="checkout-layout">
@@ -177,9 +177,9 @@ foreach ($cart as $id => $item) {
                         <div class="payment-options">
                             <?php
                             $paymentDescriptions = [
-                                'iDEAL' => 'Direct betalen via je bank.',
+                                'iDEAL' => 'Direct betalen via uw bank.',
                                 'Creditcard' => 'Snel en vertrouwd met Visa of Mastercard.',
-                                'PayPal' => 'Afrekenen via je PayPal-account.',
+                                'PayPal' => 'Afrekenen via uw PayPal-account.',
                                 'Achteraf betalen' => 'Eerst ontvangen, daarna betalen.',
                             ];
                             ?>
@@ -209,7 +209,7 @@ foreach ($cart as $id => $item) {
 
             <aside class="summary-card">
                 <p class="card-kicker">Overzicht</p>
-                <h2>Jouw bestelling</h2>
+                <h2>Uw bestelling</h2>
 
                 <div class="summary-list">
                     <?php foreach ($summaryItems as $summaryItem): ?>
@@ -243,7 +243,7 @@ foreach ($cart as $id => $item) {
         <div class="footer-content">
             <div>
                 <p class="footer-brand">QZ Webshop</p>
-                <p class="footer-text">Van winkelmand naar checkout en daarna netjes door naar je bevestiging.</p>
+                <p class="footer-text">Van winkelmand naar checkout en daarna netjes door naar Uw bevestiging.</p>
             </div>
             <div class="footer-links">
                 <a href="index.php">Home</a>

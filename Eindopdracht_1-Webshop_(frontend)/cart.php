@@ -1,8 +1,7 @@
 <?php
+ob_start();
 session_start();
-
 $cart = $_SESSION['cart'] ?? [];
-
 include_once 'productenarray.php';
 ?>
 
@@ -20,9 +19,10 @@ include_once 'productenarray.php';
     <div class="cart-shell">
         <header class="cart-header">
             <a class="back-link" href="index.php">&larr; Verder winkelen</a>
-            <p class="cart-kicker">Jouw bestelling</p>
+            <p class="cart-kicker">Uw bestelling</p>
             <h1>Winkelmand</h1>
-            <p class="cart-intro">Controleer je gekozen producten, pas aantallen aan en rond daarna eenvoudig je bestelling af.</p>
+            <p class="cart-intro">Controleer uw gekozen producten, pas aantallen aan en rond daarna eenvoudig uw
+                bestelling af.</p>
         </header>
 
         <?php $total = 0; ?>
@@ -43,7 +43,8 @@ include_once 'productenarray.php';
                         <article class="cart-item">
                             <div class="cart-image-wrap">
                                 <?php if ($product): ?>
-                                    <img src="<?= htmlspecialchars($product['afbeelding']); ?>" alt="<?= htmlspecialchars($name); ?>">
+                                    <img src="<?= htmlspecialchars($product['afbeelding']); ?>"
+                                        alt="<?= htmlspecialchars($name); ?>">
                                 <?php else: ?>
                                     <div class="cart-image-fallback">QZ</div>
                                 <?php endif; ?>
@@ -53,7 +54,8 @@ include_once 'productenarray.php';
                                 <div class="cart-copy">
                                     <p class="cart-item-label">Product</p>
                                     <h2><?= htmlspecialchars($name); ?></h2>
-                                    <p class="cart-item-meta">Prijs per stuk: &euro;<?= number_format($price, 2, ',', '.'); ?></p>
+                                    <p class="cart-item-meta">Prijs per stuk: &euro;<?= number_format($price, 2, ',', '.'); ?>
+                                    </p>
                                     <p class="cart-item-meta">Subtotaal: &euro;<?= number_format($subtotal, 2, ',', '.'); ?></p>
                                 </div>
 
@@ -89,8 +91,8 @@ include_once 'productenarray.php';
         <?php else: ?>
             <section class="empty-cart">
                 <div class="empty-icon">QZ</div>
-                <h2>Je winkelmand is nog leeg</h2>
-                <p>Kies eerst een iPhone in de webshop en kom daarna hier terug om je bestelling af te ronden.</p>
+                <h2>Uw winkelmand is nog leeg</h2>
+                <p>Kies eerst een iPhone in de webshop en kom daarna hier terug om uw bestelling af te ronden.</p>
                 <a class="shop-button" href="index.php">Bekijk producten</a>
             </section>
         <?php endif; ?>
@@ -100,7 +102,8 @@ include_once 'productenarray.php';
         <div class="footer-content">
             <div>
                 <p class="footer-brand">QZ Webshop</p>
-                <p class="footer-text">Een overzichtelijke winkelmand en een soepele route van kiezen naar afrekenen.</p>
+                <p class="footer-text">Een overzichtelijke winkelmand en een soepele route van kiezen naar afrekenen.
+                </p>
             </div>
             <div class="footer-links">
                 <a href="index.php">Home</a>
